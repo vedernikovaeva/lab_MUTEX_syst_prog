@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "L59GDzdY8D7YAXQhJESRFjCHJLjO53OjG1xjlssgE37ReZOh6B3okYTiHHqq1V6qMBQQlQkJuJw5H5h3gIk3pA==",
+  "success": true,
+  "projectFilePath": "/Users/evavedernikova/Desktop/lab_EVENT/lab_EVENT/lab_EVENT.csproj",
+  "expectedPackageFiles": [
+    "/Users/evavedernikova/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.31/microsoft.aspnetcore.app.ref.6.0.31.nupkg.sha512",
+    "/Users/evavedernikova/.nuget/packages/microsoft.netcore.app.host.osx-arm64/6.0.31/microsoft.netcore.app.host.osx-arm64.6.0.31.nupkg.sha512",
+    "/Users/evavedernikova/.nuget/packages/microsoft.netcore.app.ref/6.0.31/microsoft.netcore.app.ref.6.0.31.nupkg.sha512"
+  ],
+  "logs": []
+}

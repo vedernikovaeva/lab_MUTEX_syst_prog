@@ -1,0 +1,15 @@
+/Users/evavedernikova/Desktop/lab_EVENT/lab_EVENT/bin/Debug/net6.0/lab_EVENT
+/Users/evavedernikova/Desktop/lab_EVENT/lab_EVENT/bin/Debug/net6.0/lab_EVENT.deps.json
+/Users/evavedernikova/Desktop/lab_EVENT/lab_EVENT/bin/Debug/net6.0/lab_EVENT.runtimeconfig.json
+/Users/evavedernikova/Desktop/lab_EVENT/lab_EVENT/bin/Debug/net6.0/lab_EVENT.dll
+/Users/evavedernikova/Desktop/lab_EVENT/lab_EVENT/bin/Debug/net6.0/lab_EVENT.pdb
+/Users/evavedernikova/Desktop/lab_EVENT/lab_EVENT/obj/Debug/net6.0/lab_EVENT.csproj.AssemblyReference.cache
+/Users/evavedernikova/Desktop/lab_EVENT/lab_EVENT/obj/Debug/net6.0/lab_EVENT.GeneratedMSBuildEditorConfig.editorconfig
+/Users/evavedernikova/Desktop/lab_EVENT/lab_EVENT/obj/Debug/net6.0/lab_EVENT.AssemblyInfoInputs.cache
+/Users/evavedernikova/Desktop/lab_EVENT/lab_EVENT/obj/Debug/net6.0/lab_EVENT.AssemblyInfo.cs
+/Users/evavedernikova/Desktop/lab_EVENT/lab_EVENT/obj/Debug/net6.0/lab_EVENT.csproj.CoreCompileInputs.cache
+/Users/evavedernikova/Desktop/lab_EVENT/lab_EVENT/obj/Debug/net6.0/lab_EVENT.dll
+/Users/evavedernikova/Desktop/lab_EVENT/lab_EVENT/obj/Debug/net6.0/refint/lab_EVENT.dll
+/Users/evavedernikova/Desktop/lab_EVENT/lab_EVENT/obj/Debug/net6.0/lab_EVENT.pdb
+/Users/evavedernikova/Desktop/lab_EVENT/lab_EVENT/obj/Debug/net6.0/lab_EVENT.genruntimeconfig.cache
+/Users/evavedernikova/Desktop/lab_EVENT/lab_EVENT/obj/Debug/net6.0/ref/lab_EVENT.dll
